@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://raw.githubusercontent.com/erc-dharma/project-documentation/master/schema/latest/DHARMA_CritEdSchema.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://raw.githubusercontent.com/erc-dharma/project-documentation/master/schema/latest/DHARMA_CritEdSchema.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="https://raw.githubusercontent.com/erc-dharma/project-documentation/master/schema/latest/DHARMA_CritEdSQF.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="eng" xml:id="id"><!-- update the @xml:id at the base with the DHARMA ID, see FNC. -->
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title type="editorial">Digital Diplomatic Edition of lontar Mss. Jav. 53 dd in British Library<!-- Title given by the editor to this digital edition--></title>
+                <!--change the title of the edition starting, if possible, with the title of your text-->
+		<!-- include a translation of the title and the author's name if relevant; form a subtitle after a colon -->
+                <!--<title type="alt"></title>-->
+		    <!-- fill in any alternative title if necessary; it may also form a comment on the editorial title -->
+		<!--<title type="original" xml:lang="...-Latn"></title>-->
+                    <!-- fill in the Romanized original title if relevant, and apply the relevant three-letter ISO language code -->
+                <!--<author></author>-->
+                <!-- fill in the name of the author if relevant; repeat author is there is more than one -->
+                <respStmt>
+                    <!-- repeat the respStmt when necessary; you can also provided a free text explanation of the process in the bibliography part-->
+                    <resp>author of digital edition</resp>
+                    <!-- work done in the file, e.g. editor, intellectual authorship of edition ...-->
+                    <persName ref="part:mano"><!-- update the id -->
+                        <forename>Muhamad</forename><!-- fill in your  names — it is possible to use only <name> instead of <foreame> and <surname> -->
+                        <surname>Alnoza</surname>
+                    </persName>
+                    <persName ref="part:argr"><!-- update the id -->
+                        <forename>Arlo</forename><!-- fill in your  names — it is possible to use only <name> instead of <foreame> and <surname> -->
+                        <surname>Griffiths</surname>
+                    </persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <authority><ref target="{URI for DHARMA website}">DHARMA</ref></authority>
+                <pubPlace>Jakarta</pubPlace>
+                <idno type="filename">DiplEdBasundariRondonOr3583</idno>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by/4.0/">
+                        <p>This work is licenced under the Creative Commons Attribution 4.0 Unported Licence. To view a copy of the licence, visit https://creativecommons.org/licenses/by/4.0/ or send a letter to Creative Commons, 444 Castro Street, Suite 900, Mountain View, California, 94041, USA.</p>
+                    </licence>
+                </availability>
+                <date from="2026" to="2026">2026-2026</date>
+            </publicationStmt>
+            <sourceDesc>
+                <listWit>
+                    <!-- One witness for each manuscript. Update the content -->
+                    <witness xml:id="fakeID">
+                        <!-- Give your witness an unique identifier -->
+                        <abbr type="siglum"></abbr>
+                        <!-- Fill in the abbr @type="siglum" with the expected display for the witness siglum. Use <hi> with @rend for superscript and subscript -->
+                        <msDesc>
+                            <msIdentifier>
+                                <settlement>London</settlement>
+                                <institution>British Library</institution>
+                                <repository>Lontar</repository>
+                                <idno>Mss Jav. 53 dd</idno>
+                            </msIdentifier>
+                            <msContents>
+                                <!-- the msContents isn't mandatory -->
+                            </msContents>
+                            <physDesc>
+                                <objectDesc>
+                                    <!-- Here you can give a physical description of the manuscript in prose-->
+                                    <p>Palm-leaf manuscript. 20 leaves in Javanese script of the Merapi-Merbabu type. The leaves retain their original foliation and are arranged in complete, sequential order. Numbers 1 to 11 are flanked by two vertical strokes, whereas 10 is rendered as the character "0." Scribal corrections occasionally appear in the left or right margin.</p>
+                                </objectDesc>
+                                <handDesc> <!-- Add an attribute @hands if you have more than one hand -->
+                                    <!-- Create a handNote for each hand -->
+                                    <handNote xml:id= "A1_H1" scriptRef="class:57470 maturity:83215"> <!-- update the content of the @xml:id and the @scriptRef using the xml:id-of-the-witness -->
+                                        <abbr type="hand">A<hi rend="superscript">1</hi>:H<hi rend="subscript">1</hi></abbr><!-- Give the abbreviation siglum for the hand built on xml:id-of-the-manuscript, ":", H1, the number being incremental -->
+                                        <p>main hand of the manuscript, black ink, Javanese script</p><!-- provide a description of the hand -->
+                                    </handNote>
+                                </handDesc>
+                            </physDesc>
+                            <history>
+                                <!-- Here you can decribe the history of the manuscript in prose. Use <origDate> and <origPlace> to emphasize the place and date of creation -->
+                                <p>IOL (Mss.) Jav. 53 dd is part of MSS. Jav. 53 collections. According to Mackenzie's report (published in Blagden, 1916), this collection consists of 24 MSS writtten in cadjan leaves. These are said to have been brought by the civility of a regent from a long deserted house in distant forests, where they had lain neglected for many years. The information on IOL Jav.  53z suggests the regent in question was Kyahi Tumenggung Puger. These MSS thus to be collected, probably from the area of Puger in East Java (the 'East Hook').</p>
+                            </history>
+                        </msDesc>
+                    </witness>
+                </listWit>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+                <projectDesc>
+                    <p>Encoded in TEI according to the <ref target="{URI for DHARMA editorial conventions or page with link to Encoding Guides}">Conventions of ERC-Project DHARMA</ref>.</p>
+                    <!-- A second paragraph can be used to acknowledge any relevant funding agency, project acronym and number, any to specify for instance that the edition results from a personal research project such as a PhD.  
+  -->
+            </projectDesc>
+            <editorialDecl> 
+                <p></p>
+                <correction>
+                    <p/>
+                </correction>
+                <normalization>
+                    <p/>
+                </normalization>
+                <interpretation>
+                    <p/>
+                </interpretation>
+            </editorialDecl>
+            <samplingDecl>
+                <p/>
+            </samplingDecl>    
+        </encodingDesc>
+        <revisionDesc>
+           <change who="part:argr part:mano" when="2026-12-30" status="draft">started encoding the diplomatic edition</change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:space="preserve">
+		<body>
+			<div type="edition" xml:lang="kaw-Latn"> 
+        <ab> 
+<pb n="1r"/>
+<lb n="1r1" break="no"/>EMPTY
+
+<pb n="1v"/><fw place="left" n="1v"><num value="1">|1|</num></fw>
+<lb n="1v1" break="no"/>//0// saśiluk· loḥ hadaL̥m·| hadimantri pra<space type="binding-hole"/>bu manuḥ| rupanira putiḥ| guṅira sabotor·| sananira riṁ
+<lb n="1v2" break="no"/>bahu kiva təṅən·| satriya:lviḥ rupanira putiḥ| gədh/e\nira sa<space type="binding-hole"/>kacaṁṅ aguṁ| sana:nira paduniṅ alis·| sa hyaṁ hniṁ rupanira putiḥ|
+<lb n="1v3" break="no"/>guṅira savijiniṁ tava| sananira pamiśeṣa| saṁ hyaṁ haṅə<space type="binding-hole"/>n-aṅən·| rupanira kuniṁ| guṅira sahanak-anakan danti| hatikaḥ hata
+<lb n="1v4" break="no"/>ṅann asuku hakukuncuṁ| sananira təL̥ṅ iṅ ati| saṁ hyaṁ jaga<space type="binding-hole"/>t· pr̥mana viśeṣa| rupanira habaṁ| guṅira sanamuk·| yan (v)ina
+
+<pb n="2r"/>
+<lb n="2r1" break="no"/>stu haguṁ haṅabəki riṁ rat·| yan vinastu haṁlittan·| səsək·⌈<space type="binding-hole"/>leṅ iṅ ədom·| sananira leṅ iṁ saṁ hyaṁ haṅən-aṅən·| saṁ hyaṁ lila:
+<lb n="2r2" break="no"/>varaṇa rupanira biru| guṅira sasambhalilen·| tan patikaḥ <space type="binding-hole"/> tan pataṅan·| tan pasuku| tan pabaga tan papurus·| tan· lanaṁ ta
+<lb n="2r3" break="no"/>n vadon·| sananira tlə saṁ hyaṁ pr̥mana jagat· viśeṣa| saṁ hyaṁ <space type="binding-hole"/> taya vayaṁ-vayaṅanira| humoṙ riṁ devata| sananira riṁ vaṇaśvaha| 
+<lb n="2r4" break="no"/>sira ṅaran saṁ mole(ṙ) sira ṅaran saṁ manon·| sira hiṅara<space type="binding-hole"/> saṁṅ nimiraḥ haṅəmban intən·| hintən aṅəmu hayu| hayu duk samana|
+
+<pb n="2v"/><fw place="left" n="2v"><num value="2">|2|</num></fw>
+<lb n="2v1" break="no"/>guru prameṣṭiguru| hantasukṣma pramaṇa| hastitijati| təL̥ me<space type="binding-hole"/>ṅət·| L̥mbaka:(l)imbaka toyambaka limbhara| vastu jaladara ṭaṭit· L̥
+<lb n="2v2" break="no"/>ṅit ·| niṙmuksa baya jati| bayu saḥ sakiṁ śarira haja sira sala <space type="binding-hole"/> dalan·| hadalana sira riṁ vuvunan·| hniṁ-hniṁ tampakanira sagoni
+<lb n="2v3" break="no"/>raṅ adəg· hiya sira baṭara ba:yu hibərakn iṁ (h)ulan· L̥pas·| <space type="binding-hole"/> L̥pas ta mariṁṅ ədi sira mariṁ svaṙgganiṁ taya| (sr̥) pakna hniṁ tka svaṙgganiṁ taya
+<lb n="2v4" break="no"/>| si guru si hatis·| si {ui ra}hni sira| si racət· cut· murucu<space type="binding-hole"/>t· tuduḥ parananira| Iti siṅ añid(ra) <g type="circle"/> saṁ hyaṁ han(a)r(a)vataḥ
+
+<pb n="3r"/>
+<lb n="3r1" break="no"/>kavikunku dadi guru| suśantranku dadi ratu| purusanku maha:da<space type="binding-hole"/>di deva| sima salavaṁ hañulimpət iṁṅ idhəp· hanitihi ri(ṁ) dh(ə)p·|
+<lb n="3r2" break="no"/>viku haməcak saṁ manon·| hani/t\ihi riṁ saṁ manon·| sinamu<space type="binding-hole"/>tare si paṁL̥buṙ rajaḥ hani/t\ihi riṁ rajaḥ| si tan pavisik ṣi viśeṣa
+<lb n="3r3" break="no"/>hanitihi riṁ si tan pahidhəp·| hiṣṭi tan ananiṁ hila-hila tam·be<space type="binding-hole"/>naṁṅ iṅucap·| təgəs iṁ tan poliḥ hamabriḥ habətaniṅ avi| niṙsəṇḍi
+<lb n="3r4" break="no"/>niṙpuspa-kuruṁ campaka putiḥ| hi sepa hiku vnaṁṅ atampakan pucu<space type="binding-hole"/>kiṁ campaka putiḥ hisun hisun sapa| hisun deva ṅodha-hodhaṅ ri
+
+<pb n="3v"/><fw place="left" n="3v"><num value="3">|3|</num></fw>
+<lb n="3v1" break="no"/>laṅit· hiya sira hiya hisun·| niṙba:yu vr̥saḥ niṙbayu tan· <space type="binding-hole"/> kapiR̥ṅə: rat·| lap· niṙkasiliṙ tkeṁ don·| tus tas paṅatas·|
+<lb n="3v2" break="no"/>tbhas· limpad· patataniṁ hyaṁ| tbhas· limpad· patataniṁ deva| <space type="binding-hole"/> patiniṁ siṅ añidra <g type="circle"/> O vaṁ sakalatmane raja vṣi taye| O vaṁ visa
+<lb n="3v3" break="no"/>kala:tmane vipatayo| səhambyaḥ pehaḥ duka naraka muliḥ <space type="binding-hole"/> mariṁ paratma| paratma muliḥ mariṁ paramasukṣma| paramasukṣma muliḥ
+<lb n="3v4" break="no"/>mariṁ paramaguru| paramaguru muliḥ mariṁ paramataya| pa<space type="binding-hole"/>ramataya muliḥ mariṁ padhaṁṅava| padhaṁṅava m(u)liḥ mariṁ hn(i)ṁ| niṙni
+
+<pb n="4r"/>
+<lb n="4r1" break="no"/>niṙtanana| niṙsəṇḍi niṙpuspa-kuruṁ campaka putiḥ sapavnaṁ hatampa<space type="binding-hole"/>kan pucukiṁ campaka putiḥ haku vnaṁ hapan aku vitiṁ vnaṁ-vnaṁ huluka tan arana lu
+<lb n="4r2" break="no"/>ka papa maṇik· vindu tan pasaṁkan· maṇik iṁ rat an pavkasan· muliḥ <space type="binding-hole"/> mariṁ sukṣmaniṅ ahniṁ niṙtanana| vəvənaṅan parine <g type="circle"/> Om̐ brahma ya
+<lb n="4r3" break="no"/>namaḥ| Om̐ dr̥ṣṭa ya namaḥ| Om̐ rudra ya namaḥ| Om̐ kala: ya na<space type="binding-hole"/>maḥ| Om̐ kalika ya namaḥ| Om̐ saṙvobuta ya namaḥ| sariniṁ loka
+<lb n="4r4" break="no"/>nanta| <g type="circle"/> nihan paluṅguhanira saṁ hyaṁ hajña:na riṁ padmasana| <space type="binding-hole"/> gəṅira tan pahiṅan·| litira tan pavastu| rupanira tan pava
+
+<pb n="4v"/><fw place="left" n="4v"><num value="4">|4|</num></fw>
+<lb n="4v1" break="no"/>stu| saṁ manon paluṅguhanira riṁ pantaraniṁ leṅ iṁ pusuḥ-pu<space type="binding-hole"/>suḥ| gəṅira sahatiganiṁ L̥mud·| rupanira hahniṁ hareka rare hniṁ
+<lb n="4v2" break="no"/>| saṁ pr̥maṇa paluṅguhanira pantara leṁṅ iṅ ati gəṁṅira sa<space type="binding-hole"/>L̥mud·| rupanira putiḥ hahniṁ hacəL̥k· cəməṁ hareka rare| 
+<lb n="4v3" break="no"/>haL̥ṅən paluṅguhanira leṁṅ iṅ ati gəṅira sajava| ru<space type="binding-hole"/>panira kuniṁ hahniṁ hareka rare| ba:yu paluṅguhanira bu(ṁ)ka
+<lb n="4v4" break="no"/>hiṅ ati| gəṅira salaL̥ṙ rupanira hiR̥ṁ hahniṁ hareka ra<space type="binding-hole"/>re| śabda paluṅguhanira tṅah iṅ ati| gəṅira sagaṇaniṁ səmu
+
+<pb n="5r"/>
+<lb n="5r1" break="no"/>t· gatə(l·) rupanira habaṁ| hahniṁ hareka rare| Idhəpaluṅgu<space type="binding-hole"/>hanira tuṁtuṅ iṅ ati| gəṅira sagəL̥puṁ| rupanira haputiḥ sada
+<lb n="5r2" break="no"/>biru hahniṁ hareka rare| svaṙgganiṁ hidhəp· hanugaliṁ śabda:| <space type="binding-hole"/> svaṙgganiṁ śabda hanuṅgaliṁ ba:yu| svaṙgganiṁ ba:yu hanuṅgaliṁ haṅən-a
+<lb n="5r3" break="no"/>ṅən·| svaṙgganiṁ haṅən-aṅən· hanuṅgaliṁ pr̥maṇa| svaṙgganiṁ pr̥ma<space type="binding-hole"/>ṇa hanuṅguliṁ saṁ manon·| svaṙgganiṁ saṁ manon·| hanuṅgaliṁṅ ajña:na|
+<lb n="5r4" break="no"/>muliḥ mariṁ padmasaṇa| saḥ pvaṁ hulun ṣakiṁ padmaṣaṇa| hana pa<space type="binding-hole"/>rerenaniṅ hulun·| riṁ jo giriśalaka| pamotaniṁ hala hayu| 
+
+<pb n="5v"/><fw place="left" n="5v"><num value="5">|5|</num></fw>
+<lb n="5v1" break="no"/>habo kalavan avaṅi| saḥ pvaṅ hulun sakiṁ jogiri salaka| ha<space type="binding-hole"/>na ta parerenaniṁ hulun· riṁ taraju təpət·| hana rajoni hala
+<lb n="5v2" break="no"/>halayuniṁ buvana| sahisini rat·| saḥ pva hulun ṣakiṁ taraju tpə<space type="binding-hole"/>t·| hana ta parerenaniṁ hulun· riṁ vindu| saḥ pva hulun sakiṁ vindu| ha
+<lb n="5v3" break="no"/>na ta parerenaniṁ hulun· riṁ nanda| saḥ pva hulun· riṁ nanda| hana <space type="binding-hole"/> parerenaniṁ hulun· riṁ padma:sana həmas·| saḥ pvaṅ hulun (ṣa)kiṁ pa:dma
+<lb n="5v4" break="no"/>sana həmas·| hana ta parerenaniṅ hulun·| riṁ padma:sana ma<space type="binding-hole"/>ṇik·| samono hulun·| luputiṅ a:ṙttha niṙmmala| luput· dina:ṙ
+
+<pb n="6r"/>
+<lb n="6r1" break="no"/>mma| luput hinaji| luput· minantra| luput· yinoga| lupu<space type="binding-hole"/>t sinamadḍi| luput· hinulatan· <g type="circle"/> nihan· lakṣananiṁ haṅaṙdḍa
+<lb n="6r2" break="no"/>ṇa| hasuci harumuhun·| Om̐ gaṅga: sarasvati sinduśiva: sa kosi<space type="binding-hole"/>ki| nandi yamuna mahatisr̥ṣṭaḥ sara:yuśca maha:nadhi| saṙvvaklesa vina:si
+<lb n="6r3" break="no"/>ni| saṙvvapa:pa vimokṣane| saṙvvavigna vinasani| saṙvvaroga pra<space type="binding-hole"/>samani| Om̐ hram̐ hram̐ saḥ paramaśiva: tiṙttha mr̥ttha suci niṙmmala ya namaḥ svaha:
+<lb n="6r4" break="no"/>| Iti patiṙtthan· hakaṭa kaṙyyane|| Om̐ savasuḥ pamujanku riṁṅ a<space type="binding-hole"/>kaśa: tan anariḥ mukṣa (piṁ)| śarini puja|| Om̐ vaṇnajaya paṅavə
+
+<pb n="6v"/><fw place="left" n="6v"><num value="6">|6|</num></fw>
+<lb n="6v1" break="no"/>g·ku| sakti japa paṅucapku| Om̐ sidhi rastay{*u}ayavenamu namaḥ <space type="binding-hole"/> svaha:| hiku lakṣananiṅ aṅadəg· suku tuṅgal· hamaṣṭi hati haṅeka
+<lb n="6v2" break="no"/>cittha| Om̐ śidək ṣidi śila: pa:mira\n/ten ṣaraṣtuya venamu na<space type="binding-hole"/>maḥ svaha:| hiku lakṣananira haliṅgi <g type="circle"/> śiva: savyovirupakṣo maha:
+<lb n="6v3" break="no"/>devo maheśvaraḥ| śri ka:ṇṭa saṅkara baṙgga śoma vr̥ttilalohitaḥ<space type="binding-hole"/>| kapa:ṙdḍi kr̥tti vacaścarudra gaṅgadaroharaḥ| kr̥ṣa:nureṇa ka:smaripi
+<lb n="6v4" break="no"/>naki vr̥ṣakettana| duṙjjadityam bakoḍipa saṙvvajoṅgiri ṣo<space type="binding-hole"/>mr̥da| Ughra paśupa:ti śuliṅamadevo gaṇadipaḥ| Iśśa Iśvara 
+
+<pb n="7r"/>
+<lb n="7r1" break="no"/>Iśaṇa| kaphali parameśvaraḥ śivipaṣṭobyomakeśa| stripura <space type="binding-hole"/> ri trilocanaḥ| Iti stuti nama bhaṭara śiva: <g type="circle"/> O:m̐ ka:rastu ka:ṇṭa
+<lb n="7r2" break="no"/>staneṣeṙdḍañcandra laṭostane| candradityane tresastavindo <space type="binding-hole"/> sirona:da muṙddiḥ niṣkala jayatena:denadeśa madovaviddo| 
+<lb n="7r3" break="no"/>vicandra: O:m̐ kara mevaca| O:m̐ ka:ra tryakṣarañcova| Adama <space type="binding-hole"/> pa:ṇca:kṣaratvi pañca:kṣara tititani| Utatmantrasya lakṣaṇa(ḿ)
+<lb n="7r4" break="no"/>pañcakṣalina tryakṣara tryakṣarilina O:m̐ ka:ra:| linate<space type="binding-hole"/>na cavindu pral(i)yate| vindu praliśantena:danadalananta niṣkala(ḿ)
+
+<pb n="7v"/><fw place="left" n="7v"><num value="7">|7|</num></fw>
+<lb n="7v1" break="no"/>| niṣkalaḿ saṙvvasakiṙṇnaḿ| Aghramoṇa samut· bhuvaḥ| Iti prali<space type="binding-hole"/>na:kṣarastuti <g type="circle"/> Om̐ brahma: catuṙmuka śreṣṭaḥ brahma: vidya:tma:kaḿ muni|
+<lb n="7v2" break="no"/>brahma: ghni raktavaṙṇnaścaḥ| brahma:ṇaya:namo namaḥ| hastuti saṁ hyaṁ <space type="binding-hole"/> bra:hma: <g type="circle"/> O:m̐ viṣṇu catuṙbuja goptaḥ viṣṇu caṅgaḥ mr̥tatmakaḥ| viṣṇu
+<lb n="7v3" break="no"/>catvi maha:sukṣmaḿ vaṣṇavaya:namo namaḥ| Iti stuti bhaṭara vi<space type="binding-hole"/>ṣṇu <g type="circle"/> O:m̐ Iśvara trinaya nama| Iśvara ḍipati śiva| Iśvaras(ṭ)eta
+<lb n="7v4" break="no"/>va:ṙṇnaścaḥ| Iśvaya:namo namaḥ| Ityastuti saṁ hyaṁ hiśvara <g type="circle"/> O:m̐ <space type="binding-hole"/> namo bhavati vananta: duṙgga ka:lasaṁṅkaraḿ| mahitali mamahiṣṭa 
+
+<pb n="8r"/>
+<lb n="8r1" break="no"/>ka:mi| karotu saṙvvesvam· sartr̥ṇcam· śighran· neṣṭi bavantu haṣṭu<space type="binding-hole"/>| Ityastuti duṙggastava panulak ṣaṙvva/ba\yu <g type="circle"/> Ibuḍa:ranaḿ saṙvajaga:t pra
+<lb n="8r2" break="no"/>natha: sukanaḿ| sa:ṙvvatr̥ti maha:bare| karunya:tmanamastute| hata(va)<space type="binding-hole"/>ni pr̥thivi| nda:ḥ kita: bhaṭari tita:nathaniṁ rat· kita gumave śukaniṁ saṙ
+<lb n="8r3" break="no"/>vvapraṇi lavan· ta {*ha}hulun· veh(i) diṙgayuśa: mala vina:ṣa| hastava: pr̥thi<space type="binding-hole"/>vi kaṅ iṅago hadus· <g type="circle"/> kelasa vasodevasna sakala vasana devati ya 
+<lb n="8r4" break="no"/>muna maso svahaḥ| Iti stuti pr̥thivi <g type="circle"/> O:m̐ kare vi{ui nta}ndu telaśca| <space type="binding-hole"/> śunya kasodavatmane pañcabuta viśeṣañcaḥ śabda ghoranamastu
+
+<pb n="8v"/><fw place="left" n="8v"><num value="8">|8|</num></fw>
+<lb n="8v1" break="no"/>te| Iti /ha\stut\i/ hakaśa <g type="circle"/> rabut phalah atapa riṁ pr̥thivi pinakatam·<space type="binding-hole"/>pakan·| saṅ asih iṁ praṇa: hatapa riṁ pañcaR̥ṣi pinaka:bukti| mr̥cukuṇḍa
+<lb n="8v2" break="no"/>hatapa riṁ lokaphala pinakapaṅutus·| devata navasaṅa ha<space type="binding-hole"/>tapa riṁ kujamanava pinakababatur·| bhaṭara guru hatapa riṁ babaha
+<lb n="8v3" break="no"/>navasaṅa pinakahuṇḍa-huṇḍa| padanira ha/ta\pa riṁ svaṙgganira riṁ su<space type="binding-hole"/>ralaya pinakaśḍi| saṁ hyaṁ tugal hatapa riṁ sunya pinakapaṅastan·| saṁ
+<lb n="8v4" break="no"/>hyaṁ taya: hatapa riṁ ba:yu pinakapayuṁ| saṁ hyaṁ vaśeṣa ha/ta\pa <space type="binding-hole"/> riṁ tan ana cuṭa bun·tət· li/ga\-liga tan ana| hatapa sadhuhuriṁ hniṁ| gu
+
+<pb n="9r"/>
+<lb n="9r1" break="no"/>ru ratu hadu raṣa luhiriṁ śr̥(ṁ)gi haliṙ rupa haṅakat· liṙ bhuvaṇa<space type="binding-hole"/> hakalaśa tavaṁ hakara(ṅ)ulu śuvuṁ| harurub tan ana guru ratu hidh(i)p·
+<lb n="9r2" break="no"/>gumiliṙ mmanaḥ nolaḥhakən· ba:yu haL̥pasakən·| hana liṁgiḥ <space type="binding-hole"/> kuśumaniṁṅniṁ| hi ya sira:bədhol kaṁ vit· butul· kaṅ akaśa buṁbaṁ kaṁ pr̥
+<lb n="9r3" break="no"/>thivi dahut payuṁ tatas kajaṁ saṁ paṇḍita tlas· heca tan ana riṅ u<space type="binding-hole"/>cap·| Iti śabda pinaṇḍita <g type="circle"/> saṁ hyaṅ aruṇa haranira duk· dhavuḥ pi
+<lb n="9r4" break="no"/>ṣan· vetan· rupanira rupa:nisun· pun baru hatuṙR̥na sə<space type="binding-hole"/>mbaḥ paṅastuti| pinarikakən iṁṅ apadhaṁ tinuduhakən iṅ ahniṁ hapan a 
+
+<pb n="9v"/><fw place="left" n="9v"><num value="9">|9|</num></fw>
+<lb n="9v1" break="no"/>ku hapaṅavak· raditya vulan· tan· kneṁ tuva pati luputa riṁ <space type="binding-hole"/> pañcasudha| O:m̐ sa ba ta ha I nama śivaya| saṁ hyaṁ haruṇa duk dhavuḥ pisa
+<lb n="9v2" break="no"/>n· saṁ hyaṁ titi muyəṁ haranira duk· təṅaḥ ṅa rupanira rupanisun· <space type="binding-hole"/> pun baru haṅatuṙR̥na səmbaḥ paṅastuti riṅ saṁ jati pralina riṅ ṣaṅ aṇdara
+<lb n="9v3" break="no"/>ṇi pinarikakən iṅ apadhaṁ tinuduhakən iṅ ahniṁ| Apan aku hapaṅa<space type="binding-hole"/>vak raditya vulan· tan· kna riṁ tu\va/ pati luputa riṁ pañcasudḍa| O:m̐ sa ba ta
+<lb n="9v4" break="no"/>ha I nama śivaya| saṁ hyaṁṅ aṇdaraṇi haranira duk ḍavuḥ pisan· ku<space type="binding-hole"/>lon· rupanira rupanisun·| pun baru ha/ba\tuR̥na səmbaḥ paṅastuti riṁ saṁ 
+
+<pb n="10r"/>
+<lb n="10r1" break="no"/>jati praliṇa riṁ saṅ andarani| pinarakakən iṅ apadhaṁ tinudhuha<space type="binding-hole"/>kən iṅ ahniṁ hapan aku hapaṅavak· raditya vulan· tan· kna ri tuva pati|
+<lb n="10r2" break="no"/>luputa riṁ pañcaśuḍa| O:m̐ sa ba ta ha I nama sivayaḥ| titi puṙṇna<space type="binding-hole"/>rupa: <g type="circle"/> putra kinəmbaṙ hibu sundari təmbe lamon iṁsun mati buñcalən· tə
+<lb n="10r3" break="no"/>mbiṁṅ ri tasik· kəṭəkən· bəṭəkən gaR̥m mana(ñ)uḥ hakeḥ kaṁ tapa brata <space type="binding-hole"/> kabeḥ| halaḥ deniṅ{*u} ibhu tan paraṣa hibhu tan pasiriṅan· pukulun ibhu ⌈
+<lb n="10r4" break="no"/>yen tan ana ranak paduka bhaṭari| vastu sahulaḥ gaveniṁ janmaṣma<space type="binding-hole"/>nuṣa vuruṅa| hana siranak paduka bhaṭari vastu sahulaḥ gaveniṁ janma 
+
+<pb n="10v"/><fw place="left" n="10v"><num value="0">|0|</num></fw>
+<lb n="10v1" break="no"/>manuṣa tulus aputra habhagus haṅadəg· təmbiṅ i tasik· hadəg· pa<space type="binding-hole"/>ñji hapaṅadəg padmanagara kadi jaḥhe binebetan· nora laraṁ hisi
+<lb n="10v2" break="no"/>haniṁ raja: kadhaton· phalaniṁsun haṅavruḥhakən haji pagagaR̥<space type="binding-hole"/>man·| yen lanaṁ habagus tan kasoran padhaneṁ lanaṁ| yen vadon ayu ta
+<lb n="10v3" break="no"/>n kasoran padhaneṁ vadon· phalaniṁsun haṅavruḥhakən haji paga<space type="binding-hole"/>gaR̥man·| pagagaman· <g type="circle"/> pañcuran· mas· vinadhahan· cucupu maṇik·
+<lb n="10v4" break="no"/>hahisi laṅaṅ abagus· hisi vadon ayu hajar-ajar iṁ bahu təṅə<space type="binding-hole"/>n·| hubon-ubon riṁ ba:hu kiva kəmbhaṁ satamman pinakakapkikaniṅulun·
+
+<pb n="11r"/>
+<lb n="11r1" break="no"/>sakəṭi lima paśaśaṅoniṅulun· kekena hi du/ha\hariyaka dene no<space type="binding-hole"/>ra kedhəp· sun tiṅali padene hidhəp· phalaniṅulun aṅavruḥhakən ṣa
+<lb n="11r2" break="no"/>riniṁ pagagaR̥man·| sariniṁ pagagaR̥man· <g type="circle"/> O:m̐ maṇik· mucaṙ pi<space type="binding-hole"/>nakararahupaniṅulun· tiga cəpət· śiva sampuṙṇna jaga:satru tan pamu
+<lb n="11r3" break="no"/>suḥ hulun lalanaṁ viśeṣa puuruṣa haṇakira bhabu tan ana ha:ṅilabi <space type="binding-hole"/> huṇḍagi pragivaka: prajña: pajurit· paśaśaṅoniṁṅulun ṣabari yuta katmu
+<lb n="11r4" break="no"/>ha deniṁ ba:yu śabda hidhəp· samako lava{*ui na}n ṣatəmbe| O:m̐ sa <space type="binding-hole"/> ba ta ha I nama śivaya sida śidi tan patatapa sugiḥ tan padadana| (U)
+
+<pb n="11v"/><fw place="left" n="11v"><num value="11">|11|</num></fw>
+<lb n="11v1" break="no"/>lun· lalanaṁ viśeṣa puruṣa prajña:n pajurit haṅalaḥhakən m(u)suḥ <space type="binding-hole"/> ṣanuṣantara kalaḥ tan pasarana| kapajuritan· bihasakna <g type="circle"/> O:m̐ gaṅga
+<lb n="11v2" break="no"/>duri maha: təsə/m·\| O:m̐ ratna dukara namaste| O:m̐ hyaṁ jana vigəga| O:m̐ <space type="binding-hole"/> saṁ hyaṁ hyaṁ namastetəm·| yan adus baṅavan ṣagara hast(u)ti <g type="circle"/> Ajña:na man·də
+<lb n="11v3" break="no"/>l· hidhəp aladhəp· prakasaniṁ bayu kedhəpiṁ śabda| Ulun· raṣa puru<space type="binding-hole"/>ṣa viśeṣa| śakti vani haguna viveka tan ana baṇḍiṅ i puruṣa| kunti la
+<lb n="11v4" break="no"/>mbeniṁ huluniṁ luhuṙ śaktinira| biṣaṅucap· dropadḍi lambeniṁ ṅu<space type="binding-hole"/>lun i soṙ śaktinira kedhəp aṅucap· yudhiṣṭira hana riṁ təgək· śaktinira
+
+<pb n="12r"/>
+<lb n="12r1" break="no"/>prakaṣa puruṣa| bima ri paṅadəgan· śaktinira prakaṣa puruṣa viśe<space type="binding-hole"/>ṣa hatəguḥ halo tan· tətəs tan· buntəs· satampak paluniṅ apaṇḍe tka pu
+<lb n="12r2" break="no"/>pu(lu)vər·| danañjaya riṁṅ ati śaktinira lanaṁ vastu havala kaya| saku<space type="binding-hole"/>la sadeva lam·buṁ kiva tṅən· śaktinira saṁ hyaṁ taya saṁ hyaṁ rajaḥ panulaḥ dha
+<lb n="12r3" break="no"/>la(ṁ) smaṙ pupu kiva təṅən· śaktinira prakaśa kəsit malayu| hukut· hoket· <space type="binding-hole"/> riṁ dalamakan· kiva tṅən· śaktinira vani panas· vani pəriḥ| Aṅadəg iṅ ulu
+<lb n="12r4" break="no"/>tan aniṅkaprajuritan· si prajurit pasiriṁ hulun prajuritan ana baṇḍiki| <space type="binding-hole"/> hana kaptikaniṅulun· hapkik· tan padaməl· sugiḥ tan pabrata śakti tan pa
+
+<pb n="12v"/><fw place="left" n="12v"><num value="12">12</num></fw>
+<lb n="12v1" break="no"/>tapa rahiniṁ hulun· kadi kəmbhaṁ haṅsana rupaniṅ hulun kadi parada bina<space type="binding-hole"/>bar·| paṅadəgiṅ hulun padmanagara tan agətan tan alit· sḍə padmanagara hu
+<lb n="12v2" break="no"/>lun hapkik lalanaṁ vastu tan ana baṇḍiki| Iti kapkikan· <g type="circle"/> gaṇaga si<space type="binding-hole"/>nəpuhan ṣinuntagi maṇik· cucupa masesi miraḥ sinaban danta cucupu ma
+<lb n="12v3" break="no"/>ṇik isi hintən ṣinaban əmas· puruṣa hajənəṁ hagaliḥ saṁ hyaṁ tala<space type="binding-hole"/>ga ka:ma mijil ṣakiṁ bhaṭara puruṣ{*u)aṅkara mijilakən putra-putri janma kusu 
+<lb n="12v4" break="no"/>ma L̥viḥ ṣeta hanuṁ kəmbhaṁṅ iṁ pr̥tivi huniṅanən kəmbhaṁṅ i voṁṅ ayu <space type="binding-hole"/> sira paduka bhaṭari /ku\suma gandavati sakadhaton· śri maṁrajaḥ| sira saṁ
+
+<pb n="13r"/>
+<lb n="13r1" break="no"/>ṅ atugu kadhaṁ ton ṣira babaṅ agaṣṭa sira babaṅ agaṣṭi sira kaki <space type="binding-hole"/> sira nini sira bapa: sira babu sira laki sira bibi sira hanak lanaṁ va⌈
+<lb n="13r2" break="no"/>don· hayu hapkik· vidagda sida sira| Iti kapuruṣan kapurusen· <g type="circle"/> <space type="binding-hole"/> bhaṭara virupañji vastu tan pasiriṁ hulun aṅavruḥhakən devatani gaR̥m· ye
+<lb n="13r3" break="no"/>n lanaṁ tan kalaḥ deniṁ padhani lanaṁ ye\n/ vadon tan kalaḥha deniṁ padha<space type="binding-hole"/>niṁ vadon· patanəkan ṣabhuvaṇa L̥viḥ rupa kaduk· raṣa-raṣa vaṅi ha
+<lb n="13r4" break="no"/>mupusi raṣa kabeḥ haku rabut tan pasiriṁ hamupusi riṁ bhuvana| <space type="binding-hole"/> Iti pagagaR̥man·| sabhaṇavi| haraniṁ /la\naṁ| saṁ kumlam· L̥ṅis·| haraniṁ [śeṣa]
+
+<pb n="13v"/><fw place="left" n="13v"><num value="13">13</num></fw>
+<lb n="13v1" break="no"/>vadon·| raden· kr̥ttapati| lanaṁ| sakiṁ pañcali putri vadon· <space type="binding-hole"/> <g type="circle"/> bhaṭari huma halu(ṁ)guḥ bhaṭari mahisithi yan aṅadəg· sirapki bhaṭari
+<lb n="13v2" break="no"/>kuṇḍaṁ ri kasiḥ tumindak· bhaṭari timbha lumimbhe bhaṭari driyasmara bha<space type="binding-hole"/>ṭari rajalasmi yan ahes· bhaṭari vayadevi yan aṅago-hago pantəs·
+<lb n="13v3" break="no"/>bhaṭari rarasati pan·təs aṅigəl· bhaṭari hasmara tinon· makarupa <space type="binding-hole"/> saṁ sukaṙbbha makavak· saṁ ni/lo\tama paṅadəg ṣaṁ tuñjuṁ bhiru pinakahambək ṣaṁ sulasiḥ
+<lb n="13v4" break="no"/>paripolaḥ saṁ L̥ṁL̥ṁ mandanu kaprajun saṁ gaga mmayaṁ kavavadona<space type="binding-hole"/>n ṣaṁ meṇaka makasarīrupa L̥viḥ kəmbhaṁ sakadevatin· suklapakṣa da
+
+<pb n="14r"/>
+<lb n="14r1" break="no"/>siḥ tan padus· tan paL̥L̥ṅa maṅadəg ṣira pkik· tuhu yen· va⌈<space type="binding-hole"/>don ayu ratnaniṁ purī| kalistuhayoniṁ devi <g type="circle"/> gni hatuṁtuṁ bañu bañu
+<lb n="14r2" break="no"/>hatuṁtuṁ gni gumbhəcəniṁ b{*u}añune dadi hakaśa tələṅe dadi bhaṭara hniṁ⌈<space type="binding-hole"/>ṅe mariṅ apadhaṁ guhya paramaṙttha śivaḥ paramaṙttha donta don· holiḥ do
+<lb n="14r3" break="no"/>n· təka riṁ don·| Iti raṣaniṁ lanaṁ vadon·| bhumi hapisagara <space type="binding-hole"/> tləṁ gni haji rathi murubbha hniṁ hatuṁtuṁ L̥viḥ ga\ṅ/ga kusuma vaṙṣa viji śaśaka muru
+<lb n="14r4" break="no"/>bbha hniṁ hatuṁtuṁ svaṙgga| Iti paramaraṣaniṁ lanaṁ vadon· <g type="circle"/> tiṙttha pi<space type="binding-hole"/>kr̥ta patthiṙta buja:ṅga hatiṙttha śri śiva manuṣa ya namaḥ śvaha| vavasuḥ
+
+<pb n="14v"/><fw place="left" n="14v"><num value="14">14</num></fw>
+<lb n="14v1" break="no"/>| O:m̐ tiṙttha suci pavitra haṅalapan agəL̥ḥ talutuḥ hila-hi<space type="binding-hole"/>la: tambhəna lara roga| hararahap·| O:m̐ cam̐ camahi ya namaḥ| hakəkə
+<lb n="14v2" break="no"/>mu| O:m̐ jam̐ divasuda ya namaḥ| vavasuḥ taṅan·| O:m̐ tiṙtthamr̥ttha ya na<space type="binding-hole"/>maḥ| O:m̐ sadaśiva mr̥tha ya namaḥ| O:m̐ paramaśiva mr̥tta ya namaḥ| rarahup·
+<lb n="14v3" break="no"/><g type="circle"/> bapakaśa vus· mono denira guman·tuṁ tan pavalayu ta<space type="binding-hole"/>n· cumaṇṭel· tan pacacaṇṭel· muṙdḍaḥ huṙdḍaḥ lukat· bhaṭara| hara 
+<lb n="14v4" break="no"/>niṁ paduka bhaṭara saṁ hyaṁ puruṣa viśeṣa| hana svaṙgganira bapa: kadi <space type="binding-hole"/> manṇik iṁ bañu magiliṁ-giliṅan· titihi hulun· lpas·| Iti paṁlu 
+
+<pb n="15r"/>
+<lb n="15r1" break="no"/>kata{ui ca}niṁ bapa:kaśa <g type="circle"/> Ibu pr̥thivi vus mono denira turu lu<space type="binding-hole"/>maḥhan· jalagadhaḥ tan pavavadhaḥ muṙdḍaḥ haṙdḍaḥ huṙdaḥ hataṅiha hibu ka
+<lb n="15r2" break="no"/>mulan· lu/ka\t paduka baṭari haraniṁ paduka bhaṭari saṁ hyaṁ puruṣi vi<space type="binding-hole"/>śeṣa hana kasvaṙgganira hibhu riṁ vindumaṇik· kve kadi nalima titihi hulu 
+<lb n="15r3" break="no"/>n· lpas·| Iti paṁlu/ka\taniṁ bhu <g type="circle"/> saṁ tabya nama sivaya hiṁsun ibu ha<space type="binding-hole"/>mit· muliḥ dhatəṅa: siraṁ cucupu mas paṅaji mələṅo saṁ goleṁ pereteḥ 
+<lb n="15r4" break="no"/><g type="circle"/> O:m̐ Astu saṁ hyaṁ tala hibu hamañcabyaka padhaṁ hanəkəp· śarīni<space type="binding-hole"/>ṅ ibu kamulan· siti suti śabda pavitra vavaṇa lpas· muṙhyaṁ muṙsaḥ muṙniṁ saṁ
+
+<pb n="15v"/><fw place="left" n="15v"><num value="15">15</num></fw>
+<lb n="15v1" break="no"/>hyaṁ taya tinayakən·| dhmit kalpasanira hibhu <g type="circle"/> tijña:na śarī buvaṇa sari dadi vr̥dḍi kerat· kerut ṣatampak taṅaniṅulun phalaniṅulun haṅavruḥ 
+<lb n="15v2" break="no"/>hakən ṣarīniṁ hyaṁ hibhu kamulan· <g type="circle"/> O:m̐ hastiti muṙti praliṇa suṙpphada <space type="binding-hole"/> ta:tan ana kaR̥pe riṁ buvaṇa muṙcata muṙjiva hilaṁ| titilatira hibhu| O:m̐ saṁ
+<lb n="15v3" break="no"/>hyaṁ kalantaka ghni tiga prabedanya byahana pavaka sidi saṁ hyaṁ slaniṁ <space type="binding-hole"/> bhuvaṇa haran· saṁ hyaṁ ghni narakaḥ| pagəsəṅanira hibhu <g type="circle"/> rupa saṁ śuprabha: hava
+<lb n="15v4" break="no"/>k ṣaṁ nilotama: paṅadəg ṣaṁ tuñjuṁ bhiru polaḥ saṁ L̥ṁL̥ṁ mandanu kapra<space type="binding-hole"/>jña: saṁ gagaṙmmayaṁ pamulu saṁ kuranta| Ambə saṁ śulasiḥ kavavado/na\n ṣaṁ mena
+
+<pb n="16r"/>
+<lb n="16r1" break="no"/>ka| haji haṣṭaliṁga kalistuhayoniṅ istri <g type="circle"/> kayu pugul pinakakapuru<space type="binding-hole"/>ṣen pinakaṅulun· pinaranaku pi(ṁ)pitu savṅi piṁpitu sarahina haku tan· tə
+<lb n="16r2" break="no"/>təs hapan aku haṅavruḥhakən haji kuñci pəpət· <g type="circle"/> saṁ patr̥m· ko<space type="binding-hole"/>nu tṅaḥhiṁṅulun· saṁ hyaṁ gadhi kəmbhaṙ riṁ santəniṅulun· saṁ hyaṁ makman·tən pəpəṇṭi
+<lb n="16r3" break="no"/>l iṁ susu saṁ hyaṁ pagəḥ slaniṁ susu| kaməgəpan· <g type="circle"/> jəg haku viśeṣa ha<space type="binding-hole"/>pəkik· kinamulen ṣinaṅga deniṅ ibhu pr̥thivi pinayuṅan inasuhan· de
+<lb n="16r4" break="no"/>ni /ba\pa: hakasa: hibu grahana ṣakiṁ bapa: śakti kavanin· kapuruṣan ka<space type="binding-hole"/>viśeṣan· havak apadhaṅan· hibu grahan ṣakiṁṅ ibhu śakti v{*i}ani vibuḥ viśe
+
+<pb n="16v"/><fw place="left" n="16v"><num value="16">16</num></fw>
+<lb n="16v1" break="no"/>ṣa havak· mr̥ttha laṅgə(ṁ) hniṁ pasasaṅon ṣakiṁ bapa: sakapayuṅaniṅ a<space type="binding-hole"/>kaśa: kagəm iṅastaniṅulun· tṅən· paśaṣaṅon ṣakiṅ ibhu sakasaṅga de
+<lb n="16v2" break="no"/>niṁ pr̥thivi kagəm· de taṅan·ku kiva: vastu paśaśaṅoniṁ bapa: kala<space type="binding-hole"/>van ibhu katəmuha samaṁko sahitəmbhe haśari-sara| paśaśaṅon· <g type="circle"/> yaṁyaṁniṁ
+<lb n="16v3" break="no"/>hyaṁ agave kusumaniṁ hyaṁ huma humalaḥ kariha: mariṅ əndi sira: sun muliḥ <space type="binding-hole"/> mariṁ ta{ui pa}n pahiṅan· pəcakiṁ kuntul alayaṁ haja śira tumati /ha\ṅga ya tumrapa:
+<lb n="16v4" break="no"/>riṁṅ ahniṁ ya venamu namaḥ śvaha| śariniṁ pəpəraṣan· <g type="circle"/> yaṁyaṁ haga⌈<space type="binding-hole"/>ve kayaṁṅaniṁ hyaṁ huma huma kariya: mariṅ əndi sira: mariṁ tan pahiṅan(·) hanu
+
+<pb n="17r"/>
+<lb n="17r1" break="no"/>t· pəcakiṁ kuntul ala:yaṁ haja tumatiṅ agaya(ṁ) tumata riṅ ahniṁ| Iti <space type="binding-hole"/> yan murud· <g type="circle"/> sunya tan ananiṁ raditya vulan· lintaṁ taraṅgaṇa duk ṣəpi tan a
+<lb n="17r2" break="no"/>naniṁ sagara| duk ṣəpi tan ananiṁ gunuṁ duk ṣəpi tan ananiṁ nini duk ṣəpi <space type="binding-hole"/> tan ananiṁ kaki duśubaṙ tthan ananiṁ pr̥thivi duk ṣuvuṁ tan ananiṁṅ akaśa| duk· nora
+<lb n="17r3" break="no"/>tan ananiṁ paravatək· devatha kabeḥ byaḥsaḥ baR̥ṁ lukat ṣatandaṅa<space type="binding-hole"/>n· jəg ṣakiṁṅ akaśa bul· ṣakiṁ pr̥thivi hagətiḥ tan agətiḥ tka muṙsaḥ| hamraṣ· mguḥ tə
+<lb n="17r4" break="no"/>puṁ tavaṙ| yaṁyaṁ kaṁṅ ananduṙ yaṁyaṁ kaṁ tinandur· viparita paruvat· kita <space type="binding-hole"/> hayva ta kita tan paṅandəli saṁ hyaṁ ḍaṙmma hiṅət ayo lali tutuṙ-tutuṙ hayo patiṅə
+
+<pb n="17v"/><fw place="left" n="17v"><num value="17">17</num></fw>
+<lb n="17v1" break="no"/>suḥ papər·| hamraṣa təpuṁ tavar· <g type="circle"/> O:m̐ saṁ hyaṁ maṇik·maya: riṁ kulit· saṁ <space type="binding-hole"/> hyaṁ maṇik· śri gadhiṁ riṁ dagiṁ| saṁ hyaṁ suntagi maṇik riṅ otot· saṁ hyaṁ maṇik tiga vaṙ
+<lb n="17v2" break="no"/>ṇna ri baluṁ saṁ hyaṁ maṇik· bañu riṁ susum·| saṁ hyaṁ ṇik makampul· ri vtəṁ saṁ hyaṁ <space type="binding-hole"/> ma:ṇik· li(ṁ)gapraṇa ri pusər·| saṁ hyaṁ maṇik nilakaṇṭa ri tgək·| saṁ hyaṁ maṇik· pra
+<lb n="17v3" break="no"/>hambhaya riṁ cakəm· saṁ hyaṁ parigi maṇik iṅ untu saṁ hyaṁ maṇik· sumlək riṅ i<space type="binding-hole"/>ruṁ kaliḥ| saṁ hyaṁ maṇik· suṙyyakaṇṭa riṁ matha tṅən· saṁ hyaṁ maṇik· cañdrakaṇṭa riṁ ma
+<lb n="17v4" break="no"/>tha kiva| saṁ hyaṁ maṇik makucə/m·\ riṁ ta:liṅan· kaliḥ saṁ hyaṁ maṇik· vindu ha<space type="binding-hole"/>va riṅ ulu| saṁ hyaṁ maṇik· hanuku rat riṁ keśaḥ| saṁ hyaṁ tugu maṇik ri puruṣa: saṁ hyaṁ 
+
+<pb n="18r"/>
+<lb n="18r1" break="no"/>pañcaran maṇ(i)k· leleṅaniṁ puruṣ· saṁ hyaṁ maṇik imbaṙ vodiṁ puruṣ· saṁ <space type="binding-hole"/> hyaṁ kəṇṭora maṇik iṁ gogober·| saṁ hyaṁ maṇik· tiga vaṙṇna bhukaha
+<lb n="18r2" break="no"/>puruṣ· timajinuṙ riṁ raṣa| saṁ hyaṁ maṇik· bhuṣaṇa śaranḍuniṅ avaka⌈<space type="binding-hole"/>beḥ saṁ hyaṁ guṇuṁ maṇik· molaḥ riṁ paṅadəgan·| saṁmakana tatvanya ṅuni
+<lb n="18r3" break="no"/>haji hniṁ| ṅa| karuhun kaṅ aji śastra| Iti haji hni(ṁ) <g type="circle"/> hajar-ajara təgək· <space type="binding-hole"/> brama:ṇa riṁ gigir·| bradeva guru riṁ bahu kiva təṅən· bhaṭara ri pakəcapa
+<lb n="18r4" break="no"/>n· deva sukṣma riṁ matha kiva təṅən· bhaṭara kukub· riṁ kulit· ka<space type="binding-hole"/>sturi dagiṁ gətiḥ bhaṭara taraṁ riṁṅ otot· sukañajña:n· ri/ṅ a\ti talun riṁ
+
+<pb n="18v"/><fw place="left" n="18v"><num value="18">18</num></fw>
+<lb n="18v1" break="no"/>baluṁ sagara riṁ vətəṁ jalanaka riṁ bobokoṁ jaṁgan maṇḍala riṁ <space type="binding-hole"/> pupu kiva: təṅən· haməṅ-aməṁ tukakiṁ suku habət-abət· L̥L̥paniṁ taṅa
+<lb n="18v2" break="no"/>n·| O:m̐ śrī rupa:candra: saṁ hyaṁ hayu vus· kapaṁku den·ku| Iti haṇḍa pa<space type="binding-hole"/>tapan· <g type="circle"/> paṅadəg· teja tugul· kukuvuṁ dhadhap· kilat· raraṁga tele
+<lb n="18v3" break="no"/>rep· gegeṭoṁ gaṇa śakti saṇḍuṅan· komara sidi sudu(k)· bə<space type="binding-hole"/>L̥dhek· tidak pavaṇa lulumpat· laṁkava sisirig· lisus· pandulu
+<lb n="18v4" break="no"/>raditya: vulan· kədhep· telerep· śabda: gəR̥ḥ kilat· <space type="binding-hole"/> ṭaṭit· liṇḍu riris· hakuṇḍaṁ saṁ hyaṁ taya: tanda gəlap· tan pariri
+
+<pb n="19r"/>
+<lb n="19r1" break="no"/>s· hulun· tan katon·| Iti kapajuritan· <g type="circle"/> O:m̐ śrī tiṙttha su<space type="binding-hole"/>ci pavitra| sucenana| hanrapakən·| ma| O:m̐ tata suci śarīniṁ suci sə
+<lb n="19r2" break="no"/>pniṁ| samodanakna| ma| O:m̐ jati śri suci deva suci hamukti haśarī <space type="binding-hole"/> saṁ kna riṁ śarī hamukti haśarī saṁ luputiṁ śarī jumnaṅaṁ śarī hamuktekna śarīniṁ
+<lb n="19r3" break="no"/>śarī tata devata kabeḥ sami jumnəṅa śarī pada bhaṭara| O:m̐ kara na<space type="binding-hole"/>ma śiva:ya <g type="circle"/> paganitren·| ma| O:m̐ Adbuta vajayeṣmaha| hanambut· 
+<lb n="19r4" break="no"/>| O:m̐ vidyaye hujaḥ| hanambuhakə| O:m̐ jagat prabave ya namaḥ śvahaḥ<space type="binding-hole"/>| harasuk·| O:m̐ pururus· jvalini śvaha| haṅuculi| O:m̐ tiṣṭi bhagavan· 
+
+<pb n="19v"/><fw place="left" n="19v"><num value="19">19</num></fw>
+<lb n="19v1" break="no"/>śvahaḥ| haL̥kəbh·| O:m̐ puyumati jayante śvahaḥ <g type="circle"/> Ana ta devata <space type="binding-hole"/> sukṣma haṅadəg aṅekapaḍa| para saṁ hyaṁ niṙmmala haranira haputiḥ haṅu
+<lb n="19v2" break="no"/>l-apul·| lviṙ spaṭika rupanira haputiḥ saṁ tinadhahira| haputiḥ saṁ <space type="binding-hole"/> śinaṇḍahira| siraṅucap siranahuri sapa ta sira haku saṁ hyaṁ niṙmmala tan ana
+<lb n="19v3" break="no"/>ṅavaraha riṁ lakunku| Apan aku sakti puruṣa viśeṣa riṁ jagat kabeḥ| <space type="binding-hole"/> sukṣma kaṅ amaṅan· deva kaṁ pinaṅan· haku vaR̥g· tan pamaṅan· hapa
+<lb n="19v4" break="no"/>n aku kanadəlan· saṁ hyaṁ deva niṙmmala <g type="circle"/> n tan aṅavaraha riṁ lakunku| A<space type="binding-hole"/>pan aku sakti puruṣa viśeṣa ri jagat kabeḥ| // Iti paribon·| 
+
+<pb n="20r"/>
+<lb n="20r1" break="no"/>EMPTY
+
+<pb n="20v"/>
+<lb n="20v1" break="no"/>EMPTY
+
+            </ab>
+            </div>
+		    <div type="translation">
+		        <!-- Structure as necessary with <div>, <p>, <ab>, <lg>  -->
+		    </div>
+			  <div type="commentary">
+			      <!-- Comment regarding your edition such as the following example -->
+			     <!-- <p>The asterisk * is used to flag lemmata or forms of lemmata not recorded in the <title>Old Javanese-English Dictionary</title>.</p>-->
+			  </div>
+		    <div type="bibliography">
+		        <p><!-- explain the process of your edition here --></p>
+		        <!-- provide a list of bibliographic references used in your digital editions -->
+		        <listBibl type="bibliography">
+		            <bibl/>
+		        </listBibl>
+		        <!-- the listBibl editions is used to create a list of abbreviated text used in notes and parallels, it is more or less the equivalent of a list of abbreviations, you would find a printed edition  -->
+		        <listBibl type="editions">
+		            <bibl/>
+		        </listBibl>
+		    </div>
+		</body>
+	</text>
+</TEI>
